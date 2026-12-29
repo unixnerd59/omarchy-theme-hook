@@ -58,6 +58,13 @@ fi
 colors_file="$omarchy_theme_dir/colors.toml"
 export omarchy_theme_dir colors_file
 
+if [[ -f "$omarchy_theme_dir/light.mode" ]] || grep -qE '^mode[[:space:]]*=[[:space:]]*"light"' "$colors_file"; then
+    theme_mode=light
+else
+    theme_mode=dark
+fi
+export theme_mode
+
 hex2rgb() {
     local hex_input="${1#\#}"
     [[ $hex_input =~ ^[0-9a-fA-F]{6}$ ]] || error "Invalid hex color \"$1\" read from $colors_file."

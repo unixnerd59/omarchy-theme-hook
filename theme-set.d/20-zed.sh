@@ -1,11 +1,8 @@
 #!/bin/bash
 
-<<<<<<< HEAD
 source "${THEME_HOOK_LIB:-$HOME/.config/omarchy/hooks/theme-set.lib.sh}"
 
 new_zed_file="$omarchy_theme_dir/zed.json"
-=======
-new_zed_file="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}/zed.json"
 
 light_file="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}/light.mode"
 if [[ "${theme_mode:-}" == "light" || -f "$light_file" ]]; then
@@ -13,7 +10,6 @@ if [[ "${theme_mode:-}" == "light" || -f "$light_file" ]]; then
 else
     zed_appearance="dark"
 fi
->>>>>>> 2f4b26ec37d2a3dc666639c27220b281200d088a
 
 create_dynamic_theme() {
 cat > "$new_zed_file" << EOF

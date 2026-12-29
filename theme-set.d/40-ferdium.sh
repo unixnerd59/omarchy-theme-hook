@@ -1,6 +1,8 @@
 #!/bin/bash
 
-output_file="$HOME/.config/omarchy/current/theme/ferdium.css"
+source "${THEME_HOOK_LIB:-$HOME/.config/omarchy/hooks/theme-set.lib.sh}"
+
+output_file="$omarchy_theme_dir/ferdium.css"
 marker_start="/* omarchy-theme-hook:start */"
 marker_end="/* omarchy-theme-hook:end */"
 

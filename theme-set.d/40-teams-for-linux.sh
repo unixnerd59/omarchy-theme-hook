@@ -1,5 +1,7 @@
 #!/bin/bash
 
+source "${THEME_HOOK_LIB:-$HOME/.config/omarchy/hooks/theme-set.lib.sh}"
+
 theme_dir="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}"
 output_file="$theme_dir/teams-for-linux.css"
 

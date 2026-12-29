@@ -4,11 +4,7 @@ source "${THEME_HOOK_LIB:-$HOME/.config/omarchy/hooks/theme-set.lib.sh}"
 
 # Typora theme hook - generates CSS with current omarchy theme colors
 
-<<<<<<< HEAD
 new_typora_file="$omarchy_theme_dir/typora.css"
-=======
-new_typora_file="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}/typora.css"
->>>>>>> 2f4b26ec37d2a3dc666639c27220b281200d088a
 typora_dir="$HOME/.config/Typora/themes"
 
 light_file="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}/light.mode"

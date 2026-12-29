@@ -1,12 +1,8 @@
 #!/bin/bash
 
-<<<<<<< HEAD
 source "${THEME_HOOK_LIB:-$HOME/.config/omarchy/hooks/theme-set.lib.sh}"
 
 output_file="$omarchy_theme_dir/firefox.css"
-=======
-output_file="${omarchy_theme_dir:-$HOME/.config/omarchy/current/theme}/firefox.css"
->>>>>>> 2f4b26ec37d2a3dc666639c27220b281200d088a
 
 if ! command -v firefox >/dev/null 2>&1; then
     skipped "Firefox"

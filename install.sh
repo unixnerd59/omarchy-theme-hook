@@ -27,27 +27,18 @@ git clone --depth 1 https://github.com/imbypass/omarchy-theme-hook.git "$tmp_clo
 # Remove any old update alias
 rm -rf "$HOME/.local/share/omarchy/bin/theme-hook-update" > /dev/null 2>&1
 
-<<<<<<< HEAD
 # Remove thctl from the Omarchy tree, which is moved aside by the Omarchy 4 upgrade
 rm -rf $HOME/.local/share/omarchy/bin/thctl > /dev/null 2>&1
 
 # Create a theme control alias
 mkdir -p $HOME/.local/bin
-mv -f /tmp/theme-hook/thctl $HOME/.local/bin/thctl
+mv -f "$tmp_clone_dir/thctl" $HOME/.local/bin/thctl
 chmod +x $HOME/.local/bin/thctl
 
 # Copy the theme-set hook and its shared library to the Omarchy hooks directory
 mkdir -p $HOME/.config/omarchy/hooks/
-mv -f /tmp/theme-hook/theme-set $HOME/.config/omarchy/hooks/
-mv -f /tmp/theme-hook/theme-set.lib.sh $HOME/.config/omarchy/hooks/
-=======
-# Create a theme control alias
-mv -f "$tmp_clone_dir/thctl" "$HOME/.local/share/omarchy/bin/thctl"
-chmod +x "$HOME/.local/share/omarchy/bin/thctl"
-
-# Copy theme-set hook to Omarchy hooks directory
-mv -f "$tmp_clone_dir/theme-set" "$HOME/.config/omarchy/hooks/"
->>>>>>> 2f4b26ec37d2a3dc666639c27220b281200d088a
+mv -f "$tmp_clone_dir/theme-set" $HOME/.config/omarchy/hooks/
+mv -f "$tmp_clone_dir/theme-set.lib.sh" $HOME/.config/omarchy/hooks/
 
 # Create theme hook directory and copy scripts and helper libraries
 mkdir -p "$HOME/.config/omarchy/hooks/theme-set.d/"

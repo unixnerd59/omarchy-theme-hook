@@ -55,6 +55,10 @@ for ferdium_css in "${XDG_CONFIG_HOME:-$HOME/.config}/Ferdium/config/custom.css"
             mv "$tmp_file" "$ferdium_css"
         else
             rm -f "$tmp_file" "$ferdium_css"
+        fi
+    fi
+done
+
 # Remove Teams for Linux theme
 for teams_dir in "${XDG_CONFIG_HOME:-$HOME/.config}/teams-for-linux" "$HOME/.var/app/com.github.IsmaelMartinez.teams_for_linux/config/teams-for-linux"; do
     rm -f "$teams_dir/omarchy.css"
