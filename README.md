@@ -5,10 +5,10 @@
 
 # Omarchy Theme Hook
    
-[![Themed Apps](https://img.shields.io/badge/themed_apps-15-blue?style=for-the-badge&labelColor=0C0D11&color=A5CAB8)](https://github.com/imbypass/omarchy-theme-hook/tree/main/theme-set.d)
-[![GitHub Issues](https://img.shields.io/github/issues/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=EB7A73)](https://github.com/imbypass/omarchy-theme-hook/issues)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=8ECD84)](https://github.com/imbypass/omarchy-theme-hook/commits/main/)
-[![GitHub Stars](https://img.shields.io/github/stars/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=EFBE71)](https://github.com/imbypass/omarchy-theme-hook/stargazers)
+[![Themed Apps](https://img.shields.io/badge/themed_apps-15-blue?style=for-the-badge&labelColor=0C0D11&color=A5CAB8)](https://github.com/unixnerd59/omarchy-theme-hook/tree/main/theme-set.d)
+[![GitHub Issues](https://img.shields.io/github/issues/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=EB7A73)](https://github.com/unixnerd59/omarchy-theme-hook/issues)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=8ECD84)](https://github.com/unixnerd59/omarchy-theme-hook/commits/main/)
+[![GitHub Stars](https://img.shields.io/github/stars/imbypass/omarchy-theme-hook?style=for-the-badge&labelColor=0C0D11&color=EFBE71)](https://github.com/unixnerd59/omarchy-theme-hook/stargazers)
 
 **A lightweight, clean solution to extending your Omarchy theme to other apps.**
 
@@ -20,7 +20,7 @@ The Omarchy Theme Hook is a lightweight, clean solution to extending your Omarch
 ## Installing
 You can install the theme hook by running the following command:
 ```
-curl -fsSL https://raw.githubusercontent.com/imbypass/omarchy-theme-hook/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/unixnerd59/omarchy-theme-hook/main/install.sh | bash
 ```
 
 ## Updating
@@ -55,7 +55,7 @@ You can access it via the terminal by running `thctl`.
 ## Uninstalling
 You can remove the theme hook by running the following command:
 ```
-curl -fsSL https://raw.githubusercontent.com/imbypass/omarchy-theme-hook/main/uninstall.sh | bash
+curl -fsSL https://raw.githubusercontent.com/unixnerd59/omarchy-theme-hook/main/uninstall.sh | bash
 ```
 
 ## FAQ
